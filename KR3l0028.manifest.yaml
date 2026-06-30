@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR3l0028/v1
+canonical_location: https://kanripo.org/bkk/KR3l0028/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 王文正筆錄
+  date: '2015-08-24 23:37:40.000038'
+  source:
+    repository: kanripo
+    path: KR3l0028
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0028_000.yaml, hash: 'sha256:117a565df6134a8a4ce9cdc984b990f03613e4f8bd9684dfd65411ecd4e5ea07'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0028_000.markers.yaml, hash: 'sha256:3cc32c81180cc84a62094b4e9288d296b40aea31293d7436dcafc3a5e38c810e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0028_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 382
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0028_WYG_000-3a
+    span:
+    - body
+    - 382
+    - 5472
+  label: 王文正筆録
+  type: section
+  level: 1
+hash: sha256:785c19febfbed57321ffabb7c5b0be7da8e1e47864108eb181c6b94ad8f89936
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
