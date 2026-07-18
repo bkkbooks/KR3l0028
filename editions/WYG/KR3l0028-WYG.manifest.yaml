@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0028_000-WYG.yaml, hash: 'sha256:be135be60e7bfd082b64ac2d079e3839d9de6e2f0c1073a92519b687be4b05be'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0028_000-WYG.markers.yaml, hash: 'sha256:f15638b38095b20d100f23b434de126aeb6849c6afa049ec5b03a4cfada90d35'}
+  - {seq: 0, role: markers, filename: assets/KR3l0028_000-WYG.markers.yaml, hash: 'sha256:3508534fca1aa05a0b6378d4f537f6845cbdb9d31fd71879e923ab99c4a290b0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -41,4 +41,4 @@ table_of_contents:
   label: 王文正筆録
   type: section
   level: 1
-hash: sha256:1073c9345244c389cd2b0accd6ed6ba024e37e284633b0bdfa5a38f5b4b9c899
+hash: sha256:cbbfe10517a0e6553e2a5f7f2119497a537736b580fa2fba97d804f8ed101393

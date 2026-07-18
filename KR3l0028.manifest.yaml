@@ -22,7 +22,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0028_000.yaml, hash: 'sha256:4dd43929a70e5767652dcda36fa9f82df3d3adcdc1d32f9bfd3170c09f1eb101'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0028_000.markers.yaml, hash: 'sha256:15ed132633d32441c95979e2d7b09fce5bc814bd90ae09220db84e2110f8107c'}
+  - {seq: 0, role: markers, filename: assets/KR3l0028_000.markers.yaml, hash: 'sha256:c064491ba1077b5656ece113ae5140aa9f15939c34f6239946a56645c7704c4d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,7 @@ table_of_contents:
   label: 王文正筆録
   type: section
   level: 1
-hash: sha256:fbb15d790eada1cf7851533c4cd3de97b8e3040febc988bfb6867f8762e7252a
+hash: sha256:a8730eada4181e0eef81136067e2430bfdb5faeb64fb1b9cd8db8a2a0806153d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
